@@ -1,19 +1,19 @@
 package main
 
 import (
-	"os"
-	"strconv"
+    "os"
+    "strconv"
 
-	"aoc_2026/days"
+    "aoc_2026/days"
 )
 
 func main() {
-	day := 1
-	if len(os.Args) > 1 {
-		if n, err := strconv.Atoi(os.Args[1]); err == nil {
-			day = n
-		}
-	}
+    day := 1
+    if len(os.Args) > 1 {
+        if n, err := strconv.Atoi(os.Args[1]); err == nil {
+            day = n
+        }
+    }
 
-	days.Run(day)
+    days.Run(day)
 }
