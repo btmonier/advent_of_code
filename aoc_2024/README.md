@@ -4,7 +4,7 @@
 ```bash
 # Run based on two-digit day
 
-.\gradlew run -q -Pday=<day>
+./gradlew run -q -Pday=<day>
 ```
 
 
