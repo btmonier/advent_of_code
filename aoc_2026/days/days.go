@@ -1,16 +1,18 @@
 package days
 
 import (
-    "fmt"
-    "os"
+	"fmt"
+	"os"
 )
 
 // Run executes the solution for the given day.
 func Run(day int) {
-    switch day {
-    case 1:
-        day01()
-    default:
-        fmt.Fprintf(os.Stderr, "Day %d not implemented yet!\n", day)
-    }
+	switch day {
+	case 1:
+		day01()
+	case 2:
+		day02()
+	default:
+		fmt.Fprintf(os.Stderr, "Day %d not implemented yet!\n", day)
+	}
 }
