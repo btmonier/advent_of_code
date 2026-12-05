@@ -14,6 +14,8 @@ func Run(day int) {
 		day02()
 	case 3:
 		day03()
+	case 4:
+		day04()
 	default:
 		fmt.Fprintf(os.Stderr, "Day %d not implemented yet!\n", day)
 	}
